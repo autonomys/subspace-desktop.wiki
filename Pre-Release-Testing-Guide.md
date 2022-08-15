@@ -57,10 +57,6 @@ Help create [meaningful reports](https://forum.subspace.network/c/support/testin
 
 </details>
 
-### Flows
-
-There's a few flows available within the application
-
 ####
 
 
