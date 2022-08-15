@@ -50,9 +50,10 @@ Help create [meaningful reports](https://forum.subspace.network/c/support/testin
 
   If applicable, add screenshots to help explain your problem.
 
+```
   OS: [e.g. Ubuntu 22.04, Windows 11]
   Version [e.g. 0.6.12-prelease]
-
+```
   Add any other context about the problem here.
 
 </details>
